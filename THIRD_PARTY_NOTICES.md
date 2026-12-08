@@ -42,3 +42,7 @@ the CURRENT one with the earliest slot that has no `delivery_time` yet; the
 cut-off prefers the booked delivery's while it is still to come; the polling
 steps (5 minutes on the delivery day, 2 minutes around the delivery) and the
 "delivery approaching" scene trigger are this integration's own.
+
+## Trademarks
+
+Picnic and its logo are trademarks of Picnic B.V. This integration is unofficial and is not affiliated with, endorsed or sponsored by Picnic B.V.

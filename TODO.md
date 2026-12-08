@@ -57,6 +57,7 @@ up to date at the end of every milestone.
 
 ## Decisions
 
+- Logo/trademark (2026-12-08): no logo: the terms https://picnic.app/nl/algemene-voorwaarden/ (article 14, Intellectuele eigendomsrechten) say the rights on logos lie with Picnic and forbid publishing or reproducing parts of the app, site or services without express permission; owner Picnic B.V. read in article 2 of the same terms (footer: © 2026 Picnic); logo seen in the header of https://picnic.app but not used.
 - **Version 0.1.0 set by hand** in `package.json`, `package-lock.json`, the
   manifest and the `docker_image` tag (`ghcr.io/lm1lc3n7/gladys-picnic:0.1.0`);
   the first patch release gives 0.1.1. `test/manifest.test.js` checks the

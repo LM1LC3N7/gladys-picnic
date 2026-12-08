@@ -10,6 +10,10 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+### Changed
+
+- Trademark notice added: Picnic and its logo (no logo on the cover: Picnic reserves its logos)
+
 ## [0.1.3] - 2026-12-03
 
 ### Security

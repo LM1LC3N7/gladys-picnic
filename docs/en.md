@@ -11,6 +11,8 @@ order, and the cart. A scene trigger fires when the delivery is approaching.
 > Assistant integration, and tested against made-up answers only. Not
 > affiliated with Picnic.
 
+Picnic and its logo are trademarks of Picnic B.V. This integration is unofficial and is not affiliated with, endorsed or sponsored by Picnic B.V.
+
 ## What you get
 
 One device, **Picnic**, with these features (all read only):

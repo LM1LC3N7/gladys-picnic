@@ -12,6 +12,8 @@ scène part quand la livraison approche.
 > de l'intégration Home Assistant, et testée seulement avec des réponses
 > inventées. Sans lien avec Picnic.
 
+Picnic et son logo sont des marques de Picnic B.V. Cette intégration est non officielle, sans lien avec Picnic B.V. ni approuvée par Picnic B.V.
+
 ## Ce que vous obtenez
 
 Un appareil, **Picnic**, avec ces fonctionnalités (toutes en lecture seule) :
